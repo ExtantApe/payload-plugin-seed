@@ -35,9 +35,13 @@ Run it from a script (`runSeed(payload, options, { seed: 'demo', collections: ['
 
 **On its own.** Seed needs Payload 3.80 or later with its Next.js admin, and a test database marked once with `markTestDatabase()`. Claude is optional (`@anthropic-ai/sdk` and a key); without it, text comes from word lists. It doesn't use any other plugin.
 
+**Needs.** Payload `^3.80.0`, `@payloadcms/next` `^3.80.0`, `@payloadcms/ui` `^3.80.0`, Next.js `>=15` and React `>=19` as peer dependencies, with the Anthropic SDK `^1.7.0` optional. No other EXTANT APE plugin is required.
+
 **Works with:**
 
-- **Sample Kits** (`@extantape/payload-plugin-sample-kits`, not on npm yet): pass the same `allow` you gave Seed as Sample Kits' `adapters.seed`. Its `seedKitStory` and `removeKitRecords` then run only where Seed allows seeding. Sample Kits never imports Seed.
+- **Sample Kits** (`@extantape/payload-plugin-sample-kits`, on npm from 0.2.0): pass the same `allow` you gave Seed as Sample Kits' `adapters.seed`. Its `seedKitStory` and `removeKitRecords` then run only where Seed allows seeding. Sample Kits never imports Seed.
+
+**Color Theory.** No direct link. Its admin screens use Payload's `--theme-*` colors, so they follow Color Theory's admin colors when its `applyToAdmin` option is on.
 
 **Family.** Seed is in the Staging family, with Sandbox Mode, which is named but not built yet. The families are a working draft that may change.
 
