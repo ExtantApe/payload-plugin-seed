@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-13: 14-day check
+
+Nothing in `src/` or `test/` changed since the last entry. The changes were the release workflow, `RELEASING.md`, package metadata and a README section on what Seed needs and works with. Checked:
+
+- **Peer dependencies:** Payload, `@payloadcms/next`, `@payloadcms/ui`, Next.js and React as stated, with the Anthropic SDK marked optional in `peerDependenciesMeta`.
+- **No other EXTANT APE plugin needed:** `src/` imports no other `@extantape` package. The Sample Kits pairing passes Seed's own `allow` to Sample Kits, and the `allow` check is covered by `test/core.test.ts` and `test/integration.test.ts`. The Sample Kits side is tested in that repo.
+
+Gaps added: none.
+
 ## 2026-11-26: 14-day check
 
 - Changes since 2026-11-11: the 0.4.1 release (0d6db40), EXTANT APE named as the copyright holder (f61dd8b, e991a82), the move to `@extantape` (e9951c1, which changes the package name in the two admin component paths in `src/plugin.ts`), and two docs edits (4eda81b, b0a9936). Nothing in `test/` changed.
